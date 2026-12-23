@@ -23,13 +23,13 @@ Please follow the instruction below strictly before to install latest firmware. 
 → You can install latest firmwares below.
 
 !!! Note
-    You can find earlier firmwares download links here: :material-web: [Creality Cloud](https://www.crealitycloud.com/software-firmware/firmware/flagship-series)
+    You can find earlier firmwares download links here: :material-web: [Creality Cloud](https://www.crealitycloud.com/downloads/firmware/flagship-series/k1)
 
 
 ## Download Links
 <hr>
 
-You can install firmware from OTA or download them from :material-web: [Creality Cloud](https://www.crealitycloud.com/software-firmware/firmware/flagship-series)
+You can install firmware from OTA or download them from :material-web: [Creality Cloud](https://www.crealitycloud.com/downloads/firmware/flagship-series/k1)
 
 
 ## Installation & Update
